@@ -190,6 +190,10 @@ PR и issue приветствуются. Нашёл баг? Есть идея �
 
 ---
 
-## 📄 Лицензия
+##📷Скриншоты
 
-[MIT](LICENSE)
+<img width="1282" height="852" alt="kotitweaker_gui_AykjOrkNLl" src="https://github.com/user-attachments/assets/fc7ff391-80f1-4c0a-b689-5d7b32b98c6c" />
+<img width="1282" height="852" alt="kotitweaker_gui_Ubdf6nAuU0" src="https://github.com/user-attachments/assets/36bd2ef3-3ed5-4fa5-8ee3-8cb54f52ce09" />
+<img width="1282" height="852" alt="kotitweaker_gui_U8SFEG0D9Y" src="https://github.com/user-attachments/assets/52e0d888-3d81-4d0e-8b6b-9b083ad2a1b4" />
+<img width="1282" height="852" alt="kotitweaker_gui_1LtciGZPyp" src="https://github.com/user-attachments/assets/823546a0-26aa-4b3a-9b8e-9aa46177e777" />
+
